@@ -7,7 +7,8 @@ import 'package:example/theme/theme.dart';
 import 'package:example/util/locale/localization.dart';
 import 'package:example/util/locale/localization_delegate.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter_localizations/flutter_localizations.dart' show GlobalWidgetsLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart'
+    show GlobalWidgetsLocalizations;
 import 'package:icapps_architecture/icapps_architecture.dart';
 
 L _getLocale<L>(BuildContext context) => Localization.of(context) as L;

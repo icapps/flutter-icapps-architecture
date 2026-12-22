@@ -12,13 +12,15 @@ class ProviderWidget<T extends ChangeNotifier>
       BuildContext context,
       AppTheme theme,
       Localization localization,
-    )? childBuilder,
+    )?
+    childBuilder,
     Widget Function(
       BuildContext context,
       T viewModel,
       AppTheme theme,
       Localization localization,
-    )? childBuilderWithViewModel,
+    )?
+    childBuilderWithViewModel,
     Widget? consumerChild,
     Widget Function(BuildContext context, T viewModel, Widget? child)? consumer,
     Widget Function(
@@ -27,16 +29,17 @@ class ProviderWidget<T extends ChangeNotifier>
       Widget? child,
       AppTheme theme,
       Localization localization,
-    )? consumerWithThemeAndLocalization,
+    )?
+    consumerWithThemeAndLocalization,
     bool lazy = true,
   }) : super(
-          create: create,
-          child: child,
-          childBuilder: childBuilder,
-          childBuilderWithViewModel: childBuilderWithViewModel,
-          consumerChild: consumerChild,
-          consumer: consumer,
-          consumerWithThemeAndLocalization: consumerWithThemeAndLocalization,
-          lazy: lazy,
-        );
+         create: create,
+         child: child,
+         childBuilder: childBuilder,
+         childBuilderWithViewModel: childBuilderWithViewModel,
+         consumerChild: consumerChild,
+         consumer: consumer,
+         consumerWithThemeAndLocalization: consumerWithThemeAndLocalization,
+         lazy: lazy,
+       );
 }

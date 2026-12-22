@@ -4,7 +4,7 @@ import 'package:icapps_architecture/src/exception/network_error.dart';
 
 class TestableNetworkError extends NetworkError {
   TestableNetworkError(DioException dioException, {String? statusCodeValue})
-      : super(dioException, statusCodeValue: statusCodeValue);
+    : super(dioException, statusCodeValue: statusCodeValue);
 
   @override
   String? get getErrorCode => "Test";

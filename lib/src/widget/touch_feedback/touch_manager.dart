@@ -6,7 +6,9 @@ import 'package:icapps_architecture/icapps_architecture.dart';
 import 'package:icapps_architecture/src/widget/touch_feedback/color_touch_effect.dart';
 
 typedef TouchEffectBuilder = Widget Function(
-    BuildContext context, TouchEffectInfo touchInfo);
+  BuildContext context,
+  TouchEffectInfo touchInfo,
+);
 
 class TouchManager extends StatefulWidget {
   final Color color;
@@ -91,8 +93,8 @@ class _TouchManagerState extends State<TouchManager>
     do {
       ancestor?.ignoreTouch = true;
       if (!mounted) return;
-      ancestor =
-          ancestor?.context.findAncestorStateOfType<_TouchManagerState>();
+      ancestor = ancestor?.context
+          .findAncestorStateOfType<_TouchManagerState>();
     } while (ancestor != null);
   }
 

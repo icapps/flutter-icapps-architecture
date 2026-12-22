@@ -401,20 +401,21 @@ void testWithLogger() {
       expect(lines[0], '\x1B[38;5;199m 👾 Fatal\x1B[0m');
     });
     test('Test logger methods default build stack trace', () {
-      final formatted = OurPrettyPrinter(
-        methodCount: 0,
-        errorMethodCount: 1,
-        stackTraceBeginIndex: 0,
-        lineLength: 50,
-        colors: true,
-        printEmojis: true,
-        printTime: true,
-      ).formatStackTrace(
-        StackTrace.fromString(
-          '#1      Logger.log (package:logger/src/logger.dart:115:29)\npackages/logger/src/printers/pretty_printer.dart 91:37\npackage:logger/lib',
-        ),
-        3,
-      );
+      final formatted =
+          OurPrettyPrinter(
+            methodCount: 0,
+            errorMethodCount: 1,
+            stackTraceBeginIndex: 0,
+            lineLength: 50,
+            colors: true,
+            printEmojis: true,
+            printTime: true,
+          ).formatStackTrace(
+            StackTrace.fromString(
+              '#1      Logger.log (package:logger/src/logger.dart:115:29)\npackages/logger/src/printers/pretty_printer.dart 91:37\npackage:logger/lib',
+            ),
+            3,
+          );
 
       expect(
         formatted,

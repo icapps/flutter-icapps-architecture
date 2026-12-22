@@ -8,7 +8,7 @@ class TestWidget extends StatefulWidget {
   final VoidCallback afterLayoutCalled;
 
   const TestWidget({required this.afterLayoutCalled, Key? key})
-      : super(key: key);
+    : super(key: key);
 
   @override
   _TestWidgetState createState() => _TestWidgetState();

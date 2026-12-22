@@ -10,8 +10,8 @@ class TouchScreen extends StatefulWidget {
 
 class _TouchScreenState extends State<TouchScreen> {
   Map<Color, int> _counters = Colors.primaries.asMap().map(
-        (key, value) => MapEntry(value, 0),
-      );
+    (key, value) => MapEntry(value, 0),
+  );
 
   bool forceAndroid = false;
   bool forceIOS = false;
@@ -20,8 +20,8 @@ class _TouchScreenState extends State<TouchScreen> {
   PlatformOverwrite? get _forcePlatform => forceAndroid
       ? PlatformOverwrite.android
       : forceIOS
-          ? PlatformOverwrite.iOS
-          : null;
+      ? PlatformOverwrite.iOS
+      : null;
 
   @override
   Widget build(BuildContext context) {
@@ -71,9 +71,8 @@ class _TouchScreenState extends State<TouchScreen> {
                   onTapped: () {},
                   child: Text(
                     '0x${color.toARGB32().toRadixString(16).padLeft(8, '0')}: $count',
-                    style: Theme.of(
-                      context,
-                    ).textTheme.headlineMedium!.copyWith(color: color),
+                    style: Theme.of(context).textTheme.headlineMedium!
+                        .copyWith(color: color),
                   ),
                 ),
               );

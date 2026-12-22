@@ -154,10 +154,10 @@ class Bundle {
   /// Serializes the bundle to a flat structure that is used by the restoration
   /// framework. See [RestorationMixin]
   Map<Object?, Object?> asFlatStructure() => _internalMap.map((key, value) {
-        if (value is Bundle) {
-          return MapEntry<Object?, Object?>(key, value.asFlatStructure());
-        } else {
-          return MapEntry<Object?, Object?>(key, value);
-        }
-      });
+    if (value is Bundle) {
+      return MapEntry<Object?, Object?>(key, value.asFlatStructure());
+    } else {
+      return MapEntry<Object?, Object?>(key, value);
+    }
+  });
 }
