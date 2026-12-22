@@ -11,23 +11,26 @@ class BaseProviderWidget<T extends ChangeNotifier, Theme, Localization>
     BuildContext context,
     Theme theme,
     Localization localization,
-  )? childBuilder;
+  )?
+  childBuilder;
   final Widget Function(
     BuildContext context,
     T viewModel,
     Theme theme,
     Localization localization,
-  )? childBuilderWithViewModel;
+  )?
+  childBuilderWithViewModel;
   final Widget? consumerChild;
   final Widget Function(BuildContext context, T viewModel, Widget? child)?
-      consumer;
+  consumer;
   final Widget Function(
     BuildContext context,
     T viewModel,
     Widget? child,
     Theme theme,
     Localization localization,
-  )? consumerWithThemeAndLocalization;
+  )?
+  consumerWithThemeAndLocalization;
   final bool lazy;
 
   const BaseProviderWidget({
@@ -51,8 +54,8 @@ class BaseProviderWidget<T extends ChangeNotifier, Theme, Localization>
     this.consumerChild,
     this.childBuilderWithViewModel,
     super.key,
-  })  : this.lazy = false,
-        this.create = _notImplemented;
+  }) : this.lazy = false,
+       this.create = _notImplemented;
 
   @override
   Widget build(BuildContext context) {
@@ -61,14 +64,15 @@ class BaseProviderWidget<T extends ChangeNotifier, Theme, Localization>
         if (consumerWithThemeAndLocalization != null || consumer != null) {
           return Consumer<T>(
             child: consumerChild ?? Container(),
-            builder: consumer ??
+            builder:
+                consumer ??
                 (context, t, widget) => consumerWithThemeAndLocalization!(
-                      context,
-                      t,
-                      widget,
-                      themeLookup(context),
-                      localizationLookup(context),
-                    ),
+                  context,
+                  t,
+                  widget,
+                  themeLookup(context),
+                  localizationLookup(context),
+                ),
           );
         } else if (child != null) {
           return child!;

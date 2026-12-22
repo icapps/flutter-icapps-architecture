@@ -46,11 +46,10 @@ void main() {
     test('Test replaceWhere', () {
       expect(sut, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
       expect(
-        sut
-          ..replaceWhere(
-            (item) => item == 2 || item == 4 || item == 1 || item == 9,
-            100,
-          ),
+        sut..replaceWhere(
+          (item) => item == 2 || item == 4 || item == 1 || item == 9,
+          100,
+        ),
         [100, 100, 3, 100, 5, 6, 7, 8, 100, 10],
       );
     });

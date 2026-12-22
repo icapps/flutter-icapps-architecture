@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 /// Helper widget for reacting to lifecycle events.
 /// This widget listens to changes in the [AppLifecycleState].

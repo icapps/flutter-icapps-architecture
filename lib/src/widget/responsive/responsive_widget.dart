@@ -10,13 +10,13 @@ import 'package:flutter/widgets.dart';
 /// [landscapeBuilder] => [builder]
 class ResponsiveWidget extends StatelessWidget {
   final Function(BuildContext context, SizeInformation sizeInformation)?
-      tabletBuilder;
+  tabletBuilder;
   final Function(BuildContext context, SizeInformation sizeInformation)?
-      landscapeBuilder;
+  landscapeBuilder;
   final Function(BuildContext context, SizeInformation sizeInformation)?
-      tabletLandscapeBuilder;
+  tabletLandscapeBuilder;
   final Widget Function(BuildContext context, SizeInformation sizeInformation)?
-      builder;
+  builder;
 
   const ResponsiveWidget({
     this.tabletBuilder,

@@ -2,17 +2,18 @@ import 'package:flutter/widgets.dart';
 
 late Theme Function<Theme>(BuildContext context) themeLookup;
 late Localization Function<Localization>(BuildContext context)
-    localizationLookup;
+localizationLookup;
 
 class BaseThemeProviderWidget<Theme, Localization> extends StatelessWidget {
   final Widget Function(BuildContext context, Theme theme)? childBuilderTheme;
   final Widget Function(BuildContext context, Localization localization)?
-      childBuilderLocalization;
+  childBuilderLocalization;
   final Widget Function(
     BuildContext context,
     Theme theme,
     Localization localization,
-  )? childBuilder;
+  )?
+  childBuilder;
 
   const BaseThemeProviderWidget({
     this.childBuilderTheme,

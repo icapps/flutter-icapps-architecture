@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:icapps_architecture/icapps_architecture.dart';
 
@@ -8,7 +8,7 @@ class TestWidget extends StatefulWidget {
   final VoidCallback afterLayoutCalled;
 
   const TestWidget({required this.afterLayoutCalled, Key? key})
-      : super(key: key);
+    : super(key: key);
 
   @override
   _TestWidgetState createState() => _TestWidgetState();

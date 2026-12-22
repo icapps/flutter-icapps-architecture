@@ -45,14 +45,8 @@ Future<Tuple6<A, B, C, D, E, F>> await6<A, B, C, D, E, F>(
   Future<E> e,
   Future<F> f,
 ) {
-  return Future.wait([
-    a,
-    b,
-    c,
-    d,
-    e,
-    f,
-  ]).then((values) => Tuple6.fromList(values));
+  return Future.wait([a, b, c, d, e, f])
+      .then((values) => Tuple6.fromList(values));
 }
 
 /// Waits for all futures and returns a future containing a [Tuple7] with the
@@ -66,13 +60,6 @@ Future<Tuple7<A, B, C, D, E, F, G>> await7<A, B, C, D, E, F, G>(
   Future<F> f,
   Future<G> g,
 ) {
-  return Future.wait([
-    a,
-    b,
-    c,
-    d,
-    e,
-    f,
-    g,
-  ]).then((values) => Tuple7.fromList(values));
+  return Future.wait([a, b, c, d, e, f, g])
+      .then((values) => Tuple7.fromList(values));
 }

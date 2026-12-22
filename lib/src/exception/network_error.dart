@@ -6,12 +6,12 @@ abstract class NetworkError extends DioException with LocalizedError {
   final String? statusCodeValue;
 
   NetworkError(DioException dioException, {this.statusCodeValue})
-      : super(
-          requestOptions: dioException.requestOptions,
-          response: dioException.response,
-          error: dioException.error,
-          type: dioException.type,
-        );
+    : super(
+        requestOptions: dioException.requestOptions,
+        response: dioException.response,
+        error: dioException.error,
+        type: dioException.type,
+      );
 
   /// Flag indicating if this error should be shown in production
   bool get showInProduction => true;

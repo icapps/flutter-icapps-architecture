@@ -1,12 +1,11 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:icapps_architecture/icapps_architecture.dart';
 
 import '../../test_util.dart';
 
 void main() {
-  final alpha = 128 /
-      255; // Old withOpacity rounds the values differently so we need to do exactly the same here for screenshot testing
+  final alpha = 128 / 255; // Old withOpacity rounds the values differently so we need to do exactly the same here for screenshot testing
   testWidgets('TouchFeedBack on Android', (tester) async {
     final sut = Theme(
       data: ThemeData(platform: TargetPlatform.android),

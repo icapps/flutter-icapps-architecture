@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:icapps_architecture/icapps_architecture.dart';
 import 'package:icapps_architecture/src/widget/touch_feedback/touch_manager.dart';
 
@@ -87,17 +87,18 @@ class TouchFeedBack extends StatelessWidget {
     this.onHover,
     super.key,
   }) : this.forcePlatform = forceAndroid
-            ? PlatformOverwrite.android
-            : forceIOS
-                ? PlatformOverwrite.iOS
-                : forcePlatform;
+           ? PlatformOverwrite.android
+           : forceIOS
+           ? PlatformOverwrite.iOS
+           : forcePlatform;
 
   @override
   Widget build(BuildContext context) {
     final isAndroid =
         (forcePlatform != PlatformOverwrite.iOS && context.isAndroidTheme) ||
-            forcePlatform == PlatformOverwrite.android;
-    final isMobile = isAndroid ||
+        forcePlatform == PlatformOverwrite.android;
+    final isMobile =
+        isAndroid ||
         forcePlatform != PlatformOverwrite.web &&
             (context.isIOSTheme || forcePlatform == PlatformOverwrite.iOS);
 
@@ -118,15 +119,15 @@ class TouchFeedBack extends StatelessWidget {
         touchEffectBuilders: [
           if (isAndroid) ...[
             (context, info) => RippleTouchEffect(
-                  isTouched: info.isTouched,
-                  touchPosition: info.touchPosition,
-                  animationController: info.animationController,
-                  durationSeconds: info.durationInSeconds,
-                  borderRadius: info.borderRadius,
-                  rippleColor: isAndroidDark
-                      ? androidDarkRippleColor
-                      : androidLightRippleColor,
-                ),
+              isTouched: info.isTouched,
+              touchPosition: info.touchPosition,
+              animationController: info.animationController,
+              durationSeconds: info.durationInSeconds,
+              borderRadius: info.borderRadius,
+              rippleColor: isAndroidDark
+                  ? androidDarkRippleColor
+                  : androidLightRippleColor,
+            ),
           ],
           ...touchEffectBuilders,
         ],

@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:flutter/foundation.dart';
 import 'package:icapps_architecture/icapps_architecture.dart';
 import 'package:logger/logger.dart';
 

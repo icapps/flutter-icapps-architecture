@@ -37,9 +37,9 @@ class Localization {
       var newValue = value;
       // ignore: avoid_annotating_with_dynamic
       args.asMap().forEach(
-            (index, dynamic arg) =>
-                newValue = _replaceWith(newValue, arg, index + 1),
-          );
+        (index, dynamic arg) =>
+            newValue = _replaceWith(newValue, arg, index + 1),
+      );
       return newValue;
     } catch (e) {
       return '⚠$key⚠';

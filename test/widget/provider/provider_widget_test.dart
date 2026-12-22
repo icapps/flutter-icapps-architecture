@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:icapps_architecture/icapps_architecture.dart';
 
@@ -16,13 +16,14 @@ class ProviderWidget<T extends ChangeNotifier>
     required T Function() create,
     Widget? child,
     Widget Function(BuildContext context, Theme theme, Locale localization)?
-        childBuilder,
+    childBuilder,
     Widget Function(
       BuildContext context,
       T viewModel,
       Theme theme,
       Locale localization,
-    )? childBuilderWithViewModel,
+    )?
+    childBuilderWithViewModel,
     Widget? consumerChild,
     Widget Function(BuildContext context, T viewModel, Widget? child)? consumer,
     Widget Function(
@@ -31,30 +32,32 @@ class ProviderWidget<T extends ChangeNotifier>
       Widget? child,
       Theme theme,
       Locale localization,
-    )? consumerWithThemeAndLocalization,
+    )?
+    consumerWithThemeAndLocalization,
     bool lazy = true,
   }) : super(
-          create: create,
-          child: child,
-          childBuilder: childBuilder,
-          childBuilderWithViewModel: childBuilderWithViewModel,
-          consumerChild: consumerChild,
-          consumer: consumer,
-          consumerWithThemeAndLocalization: consumerWithThemeAndLocalization,
-          lazy: lazy,
-        );
+         create: create,
+         child: child,
+         childBuilder: childBuilder,
+         childBuilderWithViewModel: childBuilderWithViewModel,
+         consumerChild: consumerChild,
+         consumer: consumer,
+         consumerWithThemeAndLocalization: consumerWithThemeAndLocalization,
+         lazy: lazy,
+       );
 
   ProviderWidget.value({
     required T value,
     Widget? child,
     Widget Function(BuildContext context, Theme theme, Locale localization)?
-        childBuilder,
+    childBuilder,
     Widget Function(
       BuildContext context,
       T viewModel,
       Theme theme,
       Locale localization,
-    )? childBuilderWithViewModel,
+    )?
+    childBuilderWithViewModel,
     Widget? consumerChild,
     Widget Function(BuildContext context, T viewModel, Widget? child)? consumer,
     Widget Function(
@@ -63,16 +66,17 @@ class ProviderWidget<T extends ChangeNotifier>
       Widget? child,
       Theme theme,
       Locale localization,
-    )? consumerWithThemeAndLocalization,
+    )?
+    consumerWithThemeAndLocalization,
   }) : super.value(
-          value: value,
-          child: child,
-          childBuilder: childBuilder,
-          childBuilderWithViewModel: childBuilderWithViewModel,
-          consumerChild: consumerChild,
-          consumer: consumer,
-          consumerWithThemeAndLocalization: consumerWithThemeAndLocalization,
-        );
+         value: value,
+         child: child,
+         childBuilder: childBuilder,
+         childBuilderWithViewModel: childBuilderWithViewModel,
+         consumerChild: consumerChild,
+         consumer: consumer,
+         consumerWithThemeAndLocalization: consumerWithThemeAndLocalization,
+       );
 }
 
 LocaleT getLocale<LocaleT>(BuildContext _) => Locale() as LocaleT;
@@ -159,9 +163,13 @@ void main() {
       'ProviderWidget should show childbuilder with consumerWithThemeAndLocalization',
       (tester) async {
         final sut = ProviderWidget<TestViewModel>(
-          consumerWithThemeAndLocalization:
-              (context, viewModel, widget, _, __) =>
-                  const Material(child: Text('Hello')),
+          consumerWithThemeAndLocalization: (
+            context,
+            viewModel,
+            widget,
+            _,
+            __,
+          ) => const Material(child: Text('Hello')),
           create: () => TestViewModel(),
         );
 

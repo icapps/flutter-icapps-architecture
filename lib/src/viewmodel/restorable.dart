@@ -41,7 +41,8 @@ import 'package:icapps_architecture/src/util/restorable/restorable.dart';
 /// }
 /// ```
 class RestorableViewModelHolder<T extends Restorable>
-    extends RestorableChangeNotifier<T> with WidgetsBindingObserver {
+    extends RestorableChangeNotifier<T>
+    with WidgetsBindingObserver {
   /// The init function is called AFTER the state has been restored
   final void Function(T) init;
 
