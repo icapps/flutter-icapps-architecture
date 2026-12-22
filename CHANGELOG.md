@@ -1,4 +1,12 @@
 # Changelog
+## [3.0.0] - 2026-12-22
+### Breaking
+- Uses `material_ui` and `cupertino_ui` instead of Flutter's deprecated `material.dart` and `cupertino.dart`: `BaseThemeData.baseTheme` returns a `material_ui` `ThemeData`, and `TouchFeedBack`, `isAndroidTheme` and `isIOSTheme` use the `material_ui` theme
+- Requires Flutter 3.47 and Dart 3.13
+
+### Migrating
+- Run `dart fix --apply --code=migrate_design_widgets` in your app. Apps that cannot move yet stay on 2.x
+
 ## [2.2.8] - 2026-12-22
 ### Updated
 - Allow Device Info Plus v13

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:icapps_architecture/src/util/environment/environment_util.dart';
 
 /// Page route that fades in the child page

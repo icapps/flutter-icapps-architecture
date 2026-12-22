@@ -1,4 +1,4 @@
-import 'package:flutter/cupertino.dart';
+import 'package:flutter/foundation.dart';
 
 import 'impl/os_info_stub.dart' if (dart.library.io) 'impl/os_info_io.dart';
 

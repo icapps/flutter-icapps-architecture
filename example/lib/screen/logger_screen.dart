@@ -1,6 +1,6 @@
 import 'package:example/viewmodel/logger_viewmodel.dart';
 import 'package:example/widget/provider/provider_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class LoggerScreen extends StatelessWidget {
   const LoggerScreen({super.key});

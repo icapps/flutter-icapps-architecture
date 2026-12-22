@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 class ColorTouchEffect extends StatelessWidget {
   final bool isTouched;
@@ -16,7 +16,7 @@ class ColorTouchEffect extends StatelessWidget {
   Widget build(BuildContext context) {
     return ColorFiltered(
       colorFilter: ColorFilter.mode(
-        isTouched ? color : Colors.transparent,
+        isTouched ? color : const Color(0x00000000),
         BlendMode.srcATop,
       ),
       child: child,

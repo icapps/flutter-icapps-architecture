@@ -1,6 +1,6 @@
 import 'package:example/viewmodel/stream_test_viewmodel.dart';
 import 'package:example/widget/provider/provider_widget.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class StreamTestScreen extends StatelessWidget {
   const StreamTestScreen({super.key});
