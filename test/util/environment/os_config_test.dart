@@ -80,6 +80,7 @@ void main() {
             'isLowRamDevice': false,
             'physicalRamSize': 2048,
             'availableRamSize': 1024,
+            'time': 0,
           }),
         ),
       );
@@ -118,6 +119,7 @@ void main() {
             'isLowRamDevice': false,
             'physicalRamSize': 2048,
             'availableRamSize': 1024,
+            'time': 0,
             'isiOSAppOnVision': false,
           }),
         ),

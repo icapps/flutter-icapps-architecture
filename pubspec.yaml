@@ -3,7 +3,7 @@ description: icapps architecture components for flutter projects. Contains commo
 homepage: https://github.com/icapps/flutter-icapps-architecture
 repository: https://github.com/icapps/flutter-icapps-architecture
 issue_tracker: https://github.com/icapps/flutter-icapps-architecture/issues
-version: 2.2.7
+version: 2.2.8
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
@@ -11,7 +11,7 @@ environment:
 dependencies:
   computer: ^3.2.1
   connectivity_plus: ^7.0.0
-  device_info_plus: ^12.3.0
+  device_info_plus: '>=12.3.0 <14.0.0'
   dio: ^5.4.0
   flutter:
     sdk: flutter

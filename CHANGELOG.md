@@ -1,4 +1,8 @@
 # Changelog
+## [2.2.8] - 2026-12-22
+### Updated
+- Allow Device Info Plus v13
+
 ## [2.2.7] - 2026-08-11
 ### Updated
 - Updated `CombiningSmartInterceptor` to extend `Interceptor`
